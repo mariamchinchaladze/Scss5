@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: white;
+  flex: 1
+}
+
+.html {
+  @extend .card;
+  border: 3px solid hsl(11, 94%, 19%);
+  background-color: hsl(11, 83%, 60%);
+  color: hsl(12, 67%, 19%);
+}
+
+.css {
+  @extend .card;
+  border: 3px solid hsl(228, 92%, 28%);
+  color: hsl(227, 86%, 22%);
+  background-color: rgb(81, 81, 236);
+}
+
+.js {
+  @extend .card;
+  border: 3px solid hsl(303, 96%, 20%);
+  color: hsl(309, 71%, 15%);
+  background-color: hsl(303, 75%, 69%);
+}
+
